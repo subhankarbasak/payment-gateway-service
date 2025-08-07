@@ -1,2 +1,3 @@
 # payment-gateway-service
 `payment-gateway-service`** is a Laravel-based centralized payment processing solution that integrates multiple payment gateways (Razorpay, Paytm, PhonePe, IB Collect, and manual payment options) into a single platform.
+It allows client applications to easily manage and process payments securely, with support for multiple gateways and manual payment verification. The system ensures a seamless user experience, offers robust security features, and provides an extensible architecture to add more payment gateways in the future. Ideal for applications requiring a flexible and scalable payment gateway integration.
