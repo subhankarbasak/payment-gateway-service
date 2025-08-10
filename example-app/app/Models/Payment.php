@@ -11,6 +11,7 @@ class Payment extends Model
         'order_id', 'application_id', 'amount', 'currency', 'gateway', 'status',
         'return_url', 'transaction_id', 'response_data',
         'manual_transaction_id', 'manual_transaction_date', 'manual_screenshot_path',
+        'customer_phone', // Added for SMS notifications
     ];
 
     protected $casts = [

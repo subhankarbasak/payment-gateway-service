@@ -27,6 +27,7 @@ class PaymentController extends Controller
             'return_url' => 'required|url',
             'customer_name' => 'required|string',
             'customer_email' => 'required|email',
+            'customer_phone' => 'nullable|string|regex:/^\+[0-9]{10,15}$/', // Added
             'gateway' => 'required|in:ib_collect,razorpay,paytm,phonepe,manual',
         ]);
 

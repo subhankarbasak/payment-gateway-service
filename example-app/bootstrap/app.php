@@ -6,6 +6,7 @@ use Illuminate\Foundation\Configuration\Middleware;
 use App\Http\Middleware\ThemeMiddleware;
 use App\Http\Middleware\VerifyGatewaySignature;
 use Illuminate\Session\Middleware\StartSession;
+use App\Http\Middleware\LocaleMiddleware;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
@@ -19,6 +20,7 @@ return Application::configure(basePath: dirname(__DIR__))
         // Register global middleware
         $middleware->append(StartSession::class);
         $middleware->append(ThemeMiddleware::class);
+        $middleware->append(LocaleMiddleware::class);
 
         $middleware->alias([
         'verify.gateway.signature' => VerifyGatewaySignature::class,

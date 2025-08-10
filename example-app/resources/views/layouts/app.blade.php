@@ -83,6 +83,18 @@
                         </button>
                     </li>
                 </ul>
+                <!-- Language Switcher -->
+                <ul class="navbar-nav ms-3">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            {{ app()->getLocale() === 'en' ? 'English' : 'हिंदी' }}
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                            <a class="dropdown-item" href="{{ route('language.switch', ['locale' => 'en']) }}">English</a>
+                            <a class="dropdown-item" href="{{ route('language.switch', ['locale' => 'hi']) }}">हिंदी</a>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </div>
     </nav>

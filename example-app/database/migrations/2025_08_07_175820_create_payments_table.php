@@ -25,6 +25,7 @@ return new class extends Migration
             $table->string('manual_transaction_id')->nullable();
             $table->dateTime('manual_transaction_date')->nullable();
             $table->string('manual_screenshot_path')->nullable();
+            $table->string('customer_phone')->nullable(); // Added
             $table->timestamps();
         });
     }
